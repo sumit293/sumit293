@@ -72,12 +72,21 @@ I'm a developer from Nanded, Maharashtra, India. I enjoy building clean, useful 
 
 ## Projects
 
-<!-- EDIT: replace with your real repos -->
 | Project | Description | Stack |
 |:--|:--|:--|
-| [**Project One**](https://github.com/sumit293/YOUR-REPO-1) | Short description | React, Node.js |
-| [**Project Two**](https://github.com/sumit293/YOUR-REPO-2) | Short description | Python |
-| [**Project Three**](https://github.com/sumit293/YOUR-REPO-3) | Short description | Java |
+| [**Encrypty**](https://github.com/sumit293?tab=repositories) | Modular C++ file encryption and decryption system with binary file handling, stream-based I/O, serialization and safe resource management (RAII, smart pointers) | C++, OOP, File I/O, Makefile |
+| [**Barber Queue Management System**](https://github.com/sumit293?tab=repositories) | Role-based queue and appointment system with authentication, booking lifecycle, admin workflows, MVC and DAO-based database access | Java, JSP, Servlets, JDBC, MySQL |
+| [**P2P Communication System**](https://github.com/sumit293?tab=repositories) | Peer-to-peer app where peers transfer data over TCP/IP sockets, with connection management and stream handling | C++, Networking, Socket Programming |
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sumit293/sumit293/main/assets/divider.svg" width="60%" alt=""/>
+</div>
+
+## Education & Training
+
+- 🎓 **B.Tech, Computer Science**: R. C. Patel Institute of Technology, Shirpur (2023 to 2027), CGPA 7.16 / 10
+- 🛠 **Full-Stack Java Training**: Symbiosis (2 months)
+- 📜 **Certifications**: Java Development (R3 Systems India Pvt. Ltd.), Full-Stack Java Development (Capgemini)
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/sumit293/sumit293/main/assets/divider.svg" width="60%" alt=""/>
@@ -85,10 +94,9 @@ I'm a developer from Nanded, Maharashtra, India. I enjoy building clean, useful 
 
 ## Contact
 
-<!-- EDIT: put your real links -->
-- 💼 LinkedIn: [linkedin.com/in/YOUR-ID]([https://linkedin.com/in/YOUR-ID](https://www.linkedin.com/in/sumit-wani-3086a1269/))
-- 📧 Email: [your@email.com](sumitwani310@gmail.com)
-- 🌐 Portfolio: [your-portfolio.com]([https://your-portfolio.com](https://sumitwani.framer.website/))
+- 💼 LinkedIn: [linkedin.com/in/sumit-wani-3086a1269](https://www.linkedin.com/in/sumit-wani-3086a1269/)
+- 📧 Email: [sumitwani310@gmail.com](mailto:sumitwani310@gmail.com)
+- 🌐 Portfolio: [sumitwani.framer.website](https://sumitwani.framer.website/)
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/sumit293/sumit293/main/assets/footer.svg" width="100%" alt="Pixel art bonfire with a sword planted in it"/>
