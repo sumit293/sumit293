@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200">
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a45" stop-opacity="0"/><stop offset="1" stop-color="#12062b"/></linearGradient>
+<linearGradient id="tt" x1="0" x2="1"><stop offset="0" stop-color="#ffd36b"/><stop offset="1" stop-color="#ff2e93"/></linearGradient></defs>
+<rect width="1200" height="200" fill="url(#f)"/>
+<path d="M-100 90 Q 50 70 200 90 T 500 90 T 800 90 T 1100 90 T 1400 90 V 200 H -100 Z" fill="#ff2e93" opacity="0.5"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0" dur="7s" repeatCount="indefinite"/></path><path d="M-100 104 Q 50 84 200 104 T 500 104 T 800 104 T 1100 104 T 1400 104 V 200 H -100 Z" fill="#ff7a45" opacity="0.45"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0" dur="9s" repeatCount="indefinite"/></path><path d="M-100 118 Q 50 98 200 118 T 500 118 T 800 118 T 1100 118 T 1400 118 V 200 H -100 Z" fill="#2de2e6" opacity="0.3"><animateTransform attributeName="transform" type="translate" values="0 0;-300 0" dur="11s" repeatCount="indefinite"/></path>
+<rect y="150" width="1200" height="50" fill="#12062b"/>
+<text x="600" y="130" text-anchor="middle" font-family="'Arial Black','Impact','Helvetica Neue',Arial,sans-serif" font-style="italic" font-weight="900" font-size="30" letter-spacing="6" fill="url(#tt)">THANKS FOR STOPPING BY</text>
+</svg>
