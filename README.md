@@ -16,10 +16,10 @@ I'm a developer from Nanded, Maharashtra, India. I enjoy building clean, useful 
 
 <!-- EDIT: write 2-3 lines about yourself -->
 
-- 🔭 Currently working on: **your main project**
-- 🌱 Currently learning: **your tech**
+- 🔭 Currently working on: **Potato Shell**
+- 🌱 Currently learning: **CPP**
 - 🤝 Open to: **collaborations, internships and open source**
-- 💬 Ask me about: **your strongest skills**
+- 💬 Ask me about: **Everything **
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/sumit293/sumit293/main/assets/divider.svg" width="60%" alt=""/>
@@ -86,9 +86,9 @@ I'm a developer from Nanded, Maharashtra, India. I enjoy building clean, useful 
 ## Contact
 
 <!-- EDIT: put your real links -->
-- 💼 LinkedIn: [linkedin.com/in/YOUR-ID](https://linkedin.com/in/YOUR-ID)
-- 📧 Email: [your@email.com](mailto:your@email.com)
-- 🌐 Portfolio: [your-portfolio.com](https://your-portfolio.com)
+- 💼 LinkedIn: [linkedin.com/in/YOUR-ID]([https://linkedin.com/in/YOUR-ID](https://www.linkedin.com/in/sumit-wani-3086a1269/))
+- 📧 Email: [your@email.com](sumitwani310@gmail.com)
+- 🌐 Portfolio: [your-portfolio.com]([https://your-portfolio.com](https://sumitwani.framer.website/))
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/sumit293/sumit293/main/assets/footer.svg" width="100%" alt="Pixel art bonfire with a sword planted in it"/>
