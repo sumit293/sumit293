@@ -12,7 +12,7 @@
 
 # Hi, I'm Sumit 👋
 
-I'm a developer from Nanded, Maharashtra, India. I enjoy building clean, useful software and learning new tools along the way.
+I'm a developer from India. I enjoy building clean, useful software and learning new tools along the way.
 
 <!-- EDIT: write 2-3 lines about yourself -->
 
